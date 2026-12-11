@@ -51,6 +51,75 @@ th{padding:14px;background:#f6f8f5;font-weight:800;letter-spacing:.6px}td{paddin
 .stat:hover,.card:hover{transform:translateY(-3px)}
 @media(max-width:850px){.sidebar{width:100%;padding:12px}.content{padding:17px}.topbar{height:64px}.welcome{padding:27px}.welcome h1{font-size:23px}}
 @media(max-width:480px){.auth-box{padding:26px}.stats{gap:9px}.stat{padding:15px}.stat strong{font-size:19px}}
+
+/* ==========================================================
+   AGRINOVA GROUP — REDESIGN VISUEL 2026
+   Couche de présentation uniquement : aucune logique Supabase
+   ni aucun identifiant de champ/fonction n'est modifié.
+   ========================================================== */
+:root{
+ --g:#103b2b;--g2:#1d6245;--gold:#c7a56b;--cream:#f4f0e6;
+ --bg:#f4f7f3;--text:#1e2d24;--muted:#758178;--line:#e4eae3;
+ --shadow:0 16px 42px rgba(17,55,39,.075);--radius:18px;
+}
+html{scroll-behavior:smooth}
+body{background:#f4f7f3;color:var(--text);font-size:14px;letter-spacing:0}
+button,input,select,textarea{font-family:inherit}
+.auth-screen{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,#e9f0e9 0%,#f8f6ef 52%,#e7eee7 100%);padding:30px}
+.auth-screen:before,.auth-screen:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(16,59,43,.09);border-radius:50%;width:520px;height:520px;pointer-events:none}
+.auth-screen:before{top:-300px;right:-150px;box-shadow:0 0 0 35px rgba(16,59,43,.025),0 0 0 75px rgba(16,59,43,.02)}
+.auth-screen:after{bottom:-390px;left:-180px;width:620px;height:620px}
+.auth-box{position:relative;width:min(100%,480px);padding:42px 44px;border:1px solid rgba(255,255,255,.9);border-radius:26px;background:rgba(255,255,255,.92);box-shadow:0 30px 90px rgba(15,55,38,.13);backdrop-filter:blur(16px)}
+.auth-logo{width:205px;max-height:105px;object-fit:contain;margin-bottom:20px}
+.auth-box h1{font-size:26px;letter-spacing:-.7px;margin:10px 0 5px;color:var(--g)}
+.auth-box>p{font-size:13px;color:var(--muted);margin:0 0 25px}
+.layout{min-height:100vh;background:#f4f7f3}
+.sidebar{width:276px;flex:0 0 276px;padding:24px 18px;background:linear-gradient(165deg,#0b2f22 0%,#12432f 55%,#1a5038 100%);box-shadow:10px 0 40px rgba(9,43,29,.09);position:sticky;top:0;height:100vh;overflow-y:auto}
+.brand{padding:14px 12px;background:#f7f4eb;border:1px solid rgba(255,255,255,.35);border-radius:16px;margin-bottom:34px;box-shadow:0 8px 22px rgba(0,0,0,.09)}
+.brand-logo{max-width:205px}.brand-logo img{max-height:84px;object-fit:contain}
+.nav-label{margin:27px 12px 10px;color:#a8c0b0;font-size:9px;font-weight:800;letter-spacing:2px}
+.nav button{display:flex;align-items:center;gap:10px;width:100%;padding:12px 14px;margin:4px 0;border:1px solid transparent;border-radius:11px;color:#e3ece5;font-size:12px;font-weight:600;transition:background .2s,border .2s,transform .2s}
+.nav button:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.07);transform:translateX(3px)}
+.nav button.active{background:linear-gradient(100deg,rgba(199,165,107,.22),rgba(255,255,255,.08));border-color:rgba(199,165,107,.23);color:#f0d7a8;box-shadow:inset 3px 0 0 var(--gold)}
+.main{min-width:0;background:#f5f7f4}
+.topbar{height:78px;padding:0 38px;background:rgba(255,255,255,.88);border-bottom:1px solid var(--line);backdrop-filter:blur(18px);box-shadow:0 3px 16px rgba(20,50,32,.025)}
+.topbar strong{font-size:15px;font-weight:750;color:#183d2c;letter-spacing:-.2px}
+.user-info{gap:12px;color:#526158;font-weight:600}.avatar{width:39px;height:39px;background:#e8efe7;border:1px solid #dce7dc;color:#17452f;font-size:14px}
+.content{max-width:1540px;padding:34px 38px 55px}
+.welcome{min-height:210px;display:flex;flex-direction:column;justify-content:center;padding:42px 46px;border:1px solid rgba(255,255,255,.12);border-radius:24px;background:radial-gradient(ellipse at 86% 20%,rgba(199,165,107,.22),transparent 33%),linear-gradient(115deg,#0c3324 0%,#174b34 58%,#226044 100%);box-shadow:0 20px 50px rgba(12,51,36,.16);margin-bottom:25px}
+.welcome:after{width:270px;height:270px;right:-55px;bottom:-170px;border-color:rgba(255,255,255,.15);box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025)}
+.welcome h1{max-width:760px;margin:0 0 12px;font-size:clamp(25px,3vw,34px);line-height:1.15;letter-spacing:-1px;font-weight:780}
+.welcome p{font-size:14px;line-height:1.7;color:#d4e1d7;max-width:650px}
+.gold{color:#dfc18b}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0 0 22px}
+.stat,.panel,.card{border:1px solid #e6ece5;border-radius:18px;background:#fff;box-shadow:0 6px 24px rgba(19,54,34,.045)}
+.stat{position:relative;overflow:hidden;padding:22px 23px;min-height:112px;transition:transform .2s,box-shadow .2s}
+.stat:before{content:"";position:absolute;right:-22px;top:-35px;width:95px;height:95px;border-radius:50%;background:#edf4ed}
+.stat small{position:relative;color:#748078;font-size:11px;font-weight:700;letter-spacing:.25px}
+.stat strong{position:relative;display:block;margin-top:12px;color:#16452f;font-size:26px;font-weight:800;letter-spacing:-.8px}
+.stat:hover,.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.grid2,.cards{gap:18px}.cards.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.panel,.card{padding:24px}.panel h3,.card h3{margin:0 0 11px;color:#17442f;font-size:16px;font-weight:750;letter-spacing:-.3px}
+.panel p,.card p{line-height:1.75}
+.section-head{align-items:center;margin:30px 0 17px}.section-head h2{color:#153f2c;font-size:22px;font-weight:800;letter-spacing:-.65px}
+.btn{min-height:39px;padding:11px 17px;border-radius:10px;font-size:11px;font-weight:750;letter-spacing:.15px;box-shadow:none}
+.btn-primary{color:#fff;background:linear-gradient(135deg,#123f2d,#216044)}
+.btn-primary:hover{background:linear-gradient(135deg,#1b563b,#28734e);box-shadow:0 8px 20px rgba(18,63,45,.18)}
+.btn-gold{background:#e5d1a9;color:#27372c}.btn-light{background:#edf3ed;color:#19452f}.btn-danger{background:#fff0ee;color:#a33f38}
+.field{margin-bottom:16px}.field label{font-size:11px;color:#536258;font-weight:750;letter-spacing:.15px}
+.field input,.field select,.field textarea{min-height:43px;padding:12px 14px;border:1px solid #dfe7df;border-radius:11px;background:#fbfcfa;font-size:13px;color:#23352a}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#5a8b6d;box-shadow:0 0 0 4px rgba(37,103,67,.09);background:white}
+.table-wrap{border:1px solid #e5ebe4;border-radius:15px;box-shadow:0 6px 22px rgba(19,54,34,.035)}
+table{min-width:650px}th{padding:15px 16px;background:#f5f8f4;color:#657369;font-size:9px;letter-spacing:1px}td{padding:14px 16px;color:#35443a;font-size:12px}tr:hover td{background:#fbfdfb}
+.badge{padding:6px 10px;border-radius:30px;font-size:9px;font-weight:800;letter-spacing:.35px}
+.notice{padding:15px 17px;border:1px solid #eee5d2;border-radius:12px;background:#fbf7ed;color:#725d36;font-size:12px;line-height:1.7}
+.empty{padding:35px 20px;color:#89948c}.modal{border:1px solid #edf0eb;border-radius:22px;padding:30px;box-shadow:0 28px 90px rgba(0,0,0,.22)}.modal h2{font-size:22px;letter-spacing:-.5px}
+.video-frame{border-radius:16px;box-shadow:0 12px 28px rgba(0,0,0,.12)}
+.footer{color:#8b978e;padding:34px;font-size:9px;letter-spacing:1.6px}
+@media(max-width:1100px){.sidebar{width:238px;flex-basis:238px}.content{padding:25px}.topbar{padding:0 25px}.cards.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){.layout{display:block}.sidebar{position:relative;width:100%;height:auto;padding:12px 14px;overflow:visible}.brand{max-width:190px;margin:0 auto 12px;padding:8px}.brand-logo img{max-height:58px}.nav{display:flex;overflow-x:auto;gap:5px;padding:2px 0 5px;scrollbar-width:thin}.nav button{flex:0 0 auto;width:auto;white-space:nowrap;padding:10px 12px;margin:0;font-size:11px}.nav-label{display:none}.topbar{height:65px;padding:0 17px}.content{padding:18px 16px 35px}.welcome{padding:30px 26px;min-height:175px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.stat{padding:17px;min-height:98px}.stat strong{font-size:22px}.grid2,.cards,.cards.three{grid-template-columns:1fr}.section-head h2{font-size:19px}}
+@media(max-width:480px){.auth-box{padding:28px 23px}.auth-logo{width:175px}.welcome{padding:25px 21px;border-radius:18px}.welcome h1{font-size:23px}.welcome p{font-size:12px}.stats{gap:9px}.stat{padding:14px;border-radius:14px}.stat small{font-size:10px}.stat strong{font-size:19px;margin-top:8px}.panel,.card{padding:18px}.section-head{align-items:flex-start;flex-direction:column}.topbar strong{font-size:13px}.user-info{font-size:11px}}
+
 </style>
 </head>
 <body>
